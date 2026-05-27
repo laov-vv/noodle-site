@@ -1,0 +1,81 @@
+# Decap CMS Configuration
+# After deploying, access admin at: https://yourdomain.com/admin
+# Log in with your GitHub account
+
+backend:
+  name: github
+  repo: your-org/noodle-site       # ⚠️ CHANGE THIS to your GitHub repo
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth              # Use Netlify Identity or GitHub OAuth
+
+media_folder: public/images        # Where uploaded images go
+public_folder: /images             # Image URL path in the site
+
+collections:
+  # ────────────── Products ──────────────
+  - name: products
+    label: "Products"
+    label_singular: "Product"
+    folder: content/products
+    create: true
+    identifier_field: id
+    fields:
+      - { label: "Product ID", name: "id", widget: "string", hint: "e.g. classic-beef" }
+      - { label: "Image", name: "image", widget: "image", required: false }
+      - { label: "Name (UZ)", name: "name_uz", widget: "string" }
+      - { label: "Name (RU)", name: "name_ru", widget: "string" }
+      - { label: "Name (EN)", name: "name_en", widget: "string" }
+      - { label: "Description (UZ)", name: "desc_uz", widget: "text" }
+      - { label: "Description (RU)", name: "desc_ru", widget: "text" }
+      - { label: "Description (EN)", name: "desc_en", widget: "text" }
+      - { label: "Ingredients (UZ)", name: "ingredients_uz", widget: "text" }
+      - { label: "Ingredients (RU)", name: "ingredients_ru", widget: "text" }
+      - { label: "Ingredients (EN)", name: "ingredients_en", widget: "text" }
+
+  # ────────────── News / Blog ──────────────
+  - name: news
+    label: "News"
+    label_singular: "Article"
+    folder: content/news
+    create: true
+    slug: "{{slug}}-{{year}}-{{month}}-{{day}}"
+    fields:
+      - { label: "Title (UZ)", name: "title_uz", widget: "string" }
+      - { label: "Title (RU)", name: "title_ru", widget: "string" }
+      - { label: "Title (EN)", name: "title_en", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Cover Image", name: "image", widget: "image", required: false }
+      - { label: "Body (UZ)", name: "body_uz", widget: "markdown" }
+      - { label: "Body (RU)", name: "body_ru", widget: "markdown" }
+      - { label: "Body (EN)", name: "body_en", widget: "markdown" }
+
+  # ────────────── Homepage Content ──────────────
+  - name: homepage
+    label: "Homepage"
+    files:
+      - label: "Hero & Values"
+        name: homepage
+        file: content/homepage.md
+        fields:
+          - { label: "Hero Title (UZ)", name: "hero_title_uz", widget: "string" }
+          - { label: "Hero Title (RU)", name: "hero_title_ru", widget: "string" }
+          - { label: "Hero Title (EN)", name: "hero_title_en", widget: "string" }
+          - { label: "Hero Subtitle (UZ)", name: "hero_sub_uz", widget: "text" }
+          - { label: "Hero Subtitle (RU)", name: "hero_sub_ru", widget: "text" }
+          - { label: "Hero Subtitle (EN)", name: "hero_sub_en", widget: "text" }
+          - { label: "Mission Statement (UZ)", name: "mission_uz", widget: "text" }
+          - { label: "Mission Statement (RU)", name: "mission_ru", widget: "text" }
+          - { label: "Mission Statement (EN)", name: "mission_en", widget: "text" }
+
+  # ────────────── About Page ──────────────
+  - name: about
+    label: "About Page"
+    files:
+      - label: "About Content"
+        name: about
+        file: content/about.md
+        fields:
+          - { label: "Story (UZ)", name: "story_uz", widget: "markdown" }
+          - { label: "Story (RU)", name: "story_ru", widget: "markdown" }
+          - { label: "Story (EN)", name: "story_en", widget: "markdown" }

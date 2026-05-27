@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Noodle Brand",
+    "tagline": "A Bowl of Warmth"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "distributors": "Distributors",
+    "news": "News"
+  },
+  "home": {
+    "hero": {
+      "title": "A Bowl of Warmth",
+      "subtitle": "Instant noodles crafted with the taste of Central Asia",
+      "cta": "View Products"
+    },
+    "features": {
+      "title": "Why Choose Us?",
+      "items": [
+        {
+          "title": "Natural Ingredients",
+          "desc": "Only the finest wheat and natural spices"
+        },
+        {
+          "title": "Traditional Taste",
+          "desc": "Authentic flavors of Central Asian cuisine"
+        },
+        {
+          "title": "Quick to Prepare",
+          "desc": "Ready in just 3 minutes"
+        }
+      ]
+    },
+    "coverage": {
+      "title": "5 Countries, One Taste",
+      "subtitle": "Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan",
+      "desc": "Our products are available across all of Central Asia"
+    },
+    "values": {
+      "title": "Our Values",
+      "items": [
+        { "title": "Quality", "desc": "Highest quality standards" },
+        { "title": "Tradition", "desc": "Recipes passed down through generations" },
+        { "title": "Innovation", "desc": "Modern production technology" }
+      ]
+    }
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Explore our range of noodles",
+    "viewDetails": "View Details",
+    "ingredients": "Ingredients",
+    "nutrition": "Nutritional Information",
+    "preparation": "How to Prepare",
+    "prepSteps": [
+      "Open the package",
+      "Add seasoning",
+      "Pour 300ml of boiling water",
+      "Wait 3 minutes and stir",
+      "Ready! Enjoy!"
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Our noodle story in Central Asia",
+    "story": "Our story is simple — to bring the rich culinary traditions of Central Asia to every corner of the region in instant noodle form. Using the highest quality wheat and natural spices, we ensure every bowl is filled with warmth and flavor.",
+    "mission": "Our mission is to deliver quick, delicious, and quality meals to every family in Central Asia.",
+    "factory": "Our modern factory is equipped with cutting-edge technology and meets international quality standards.",
+    "timeline": {
+      "title": "Our Journey",
+      "items": [
+        { "year": "2015", "event": "Company founded" },
+        { "year": "2017", "event": "First production line launched" },
+        { "year": "2020", "event": "Export began to Kazakhstan & Kyrgyzstan" },
+        { "year": "2023", "event": "Entry into Tajikistan & Turkmenistan markets" },
+        { "year": "2025", "event": "Next-gen noodle line introduced" }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch",
+    "address": "Tashkent, Uzbekistan",
+    "phone": "+998 XX XXX XX XX",
+    "email": "info@noodle.uz",
+    "form": {
+      "name": "Your Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send",
+      "success": "Your message has been received!",
+      "error": "An error occurred. Please try again."
+    }
+  },
+  "distributors": {
+    "title": "Distributors",
+    "subtitle": "Become a Partner",
+    "desc": "Join our distribution network across Central Asia. We're looking for reliable partners in every country.",
+    "benefits": [
+      "Competitive pricing",
+      "Marketing support",
+      "Regular supply",
+      "Product training"
+    ],
+    "cta": "Apply to Become a Distributor",
+    "countries": "Coverage Countries",
+    "countryList": "Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan"
+  },
+  "news": {
+    "title": "News",
+    "subtitle": "Latest news and events",
+    "readMore": "Read More",
+    "noNews": "No news yet"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "followUs": "Follow Us"
+  }
+}

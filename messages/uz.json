@@ -1,0 +1,122 @@
+{
+  "site": {
+    "name": "Noodle Brand",
+    "tagline": "Bir piyola iliqlik"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "distributors": "Distribyutorlar",
+    "news": "Yangiliklar"
+  },
+  "home": {
+    "hero": {
+      "title": "Bir piyola iliqlik",
+      "subtitle": "Markaziy Osiyo ta'mi bilan tayyorlangan tez tayyorlanadigan noodle",
+      "cta": "Mahsulotlarni ko'rish"
+    },
+    "features": {
+      "title": "Nega bizni tanlashadi?",
+      "items": [
+        {
+          "title": "Tabiiy masalliqlar",
+          "desc": "Faqat eng yaxshi bug'doy va tabiiy ziravorlar"
+        },
+        {
+          "title": "An'anaviy ta'm",
+          "desc": "Markaziy Osiyo oshxonasining asl ta'mi"
+        },
+        {
+          "title": "Tez tayyorlanadi",
+          "desc": "3 daqiqada dasturxonga tayyor"
+        }
+      ]
+    },
+    "coverage": {
+      "title": "5 davlat, bitta ta'm",
+      "subtitle": "O'zbekiston, Qozog'iston, Qirg'iziston, Tojikiston, Turkmaniston",
+      "desc": "Mahsulotlarimiz butun Markaziy Osiyo bo'ylab mavjud"
+    },
+    "values": {
+      "title": "Bizning qadriyatlarimiz",
+      "items": [
+        { "title": "Sifat", "desc": "Eng yuqori sifat standartlari" },
+        { "title": "An'ana", "desc": "Avloddan-avlodga o'tgan retseptlar" },
+        { "title": "Innovatsiya", "desc": "Zamonaviy ishlab chiqarish texnologiyalari" }
+      ]
+    }
+  },
+  "products": {
+    "title": "Mahsulotlar",
+    "subtitle": "Bizning noodle turlari bilan tanishing",
+    "viewDetails": "Batafsil",
+    "ingredients": "Masalliqlar",
+    "nutrition": "Oziqaviy qiymati",
+    "preparation": "Tayyorlash usuli",
+    "prepSteps": [
+      "Qopni oching",
+      "Masalliqlarni qo'shing",
+      "300 ml qaynoq suv quying",
+      "3 daqiqa kuting va aralashtiring",
+      "Tayyor! Yoqimli ishtaha!"
+    ]
+  },
+  "about": {
+    "title": "Biz haqimizda",
+    "subtitle": "Markaziy Osiyoning noodle tarixi",
+    "story": "Bizning hikoyamiz oddiy — Markaziy Osiyo boy ta'm an'analarini tez tayyorlanadigan noodle formatida butun mintaqaga yetkazish. Eng yuqori sifatli bug'doy va tabiiy ziravorlardan foydalanib, har bir piyola iliqlik va ta'mga to'la bo'lishini ta'minlaymiz.",
+    "mission": "Missiyamiz — Markaziy Osiyodagi har bir oilaga tez, mazali va sifatli taom yetkazish.",
+    "factory": "Zamonaviy fabrikamiz eng so'nggi texnologiyalar bilan jihozlangan va xalqaro sifat standartlariga javob beradi.",
+    "timeline": {
+      "title": "Rivojlanish tarixi",
+      "items": [
+        { "year": "2015", "event": "Kompaniyaga asos solindi" },
+        { "year": "2017", "event": "Birinchi ishlab chiqarish liniyasi ishga tushirildi" },
+        { "year": "2020", "event": "Eksport Qozog'iston va Qirg'izistonga boshlandi" },
+        { "year": "2023", "event": "Tojikiston va Turkmaniston bozoriga kirish" },
+        { "year": "2025", "event": "Yangi avlod noodle liniyasi taqdim etildi" }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Aloqa",
+    "subtitle": "Biz bilan bog'laning",
+    "address": "Toshkent, O'zbekiston",
+    "phone": "+998 XX XXX XX XX",
+    "email": "info@noodle.uz",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Email",
+      "message": "Xabar",
+      "submit": "Yuborish",
+      "success": "Xabaringiz qabul qilindi!",
+      "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring."
+    }
+  },
+  "distributors": {
+    "title": "Distribyutorlar",
+    "subtitle": "Hamkor bo'ling",
+    "desc": "Markaziy Osiyo bo'ylab tarqatish tarmog'imizga qo'shiling. Biz har bir davlatda ishonchli hamkorlarni qidirmoqdamiz.",
+    "benefits": [
+      "Raqobatbardosh narxlar",
+      "Marketing yordami",
+      "Muntazam yetkazib berish",
+      "Mahsulot o'qitish"
+    ],
+    "cta": "Distribyutor bo'lish uchun ariza",
+    "countries": "Qamrov davlatlari",
+    "countryList": "O'zbekiston, Qozog'iston, Qirg'iziston, Tojikiston, Turkmaniston"
+  },
+  "news": {
+    "title": "Yangiliklar",
+    "subtitle": "So'nggi yangiliklar va tadbirlar",
+    "readMore": "Batafsil o'qish",
+    "noNews": "Hozircha yangiliklar yo'q"
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan.",
+    "followUs": "Ijtimoiy tarmoqlar"
+  }
+}
